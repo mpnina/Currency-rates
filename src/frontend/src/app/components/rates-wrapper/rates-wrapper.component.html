@@ -1,0 +1,49 @@
+<section *ngIf="!error" class="layout">
+
+  <div class="header">
+    <h1 class="title">{{title}}</h1>
+    <div class="filters">
+      <mat-form-field>
+        <mat-label>Sort</mat-label>
+        <mat-select [formControl]="sortCtrl">
+          <mat-option *ngFor="let opt of sortOptions" [value]="opt">
+            {{ opt.label }}
+          </mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill">
+        <mat-label>Search Month / Year</mat-label>
+        <mat-select [formControl]="monthYearCtrl">
+          <mat-option *ngFor="let option of selectMonthOptions" [value]="option">
+            {{ option }}
+          </mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" (click)="show()">
+        {{ showen ? 'Hide' : 'Show' }}
+      </button>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <div class="left">
+      <mat-card>
+        <app-rates-chart [rates]="rates" [highlightIndex]="highlightIndex"></app-rates-chart>
+      </mat-card>
+
+      <mat-card *ngIf="showen" class="table-card">
+        <app-forecast-diff-matrix></app-forecast-diff-matrix>
+      </mat-card>
+    </div>
+
+    <div class="right">
+      <mat-card class="table-card large">
+        <app-rates-table [rates]="rates" [highlightIndex]="highlightIndex"></app-rates-table>
+      </mat-card>
+    </div>
+
+  </div>
+</section>

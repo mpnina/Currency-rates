@@ -1,0 +1,15 @@
+.table {
+  width: 600px;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 2px;
+  width: 140px;
+  text-align: center;
+}
+
+.mat-header-cell{
+  background-color: #f3dde1 !important;
+}

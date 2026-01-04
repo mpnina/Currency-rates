@@ -1,0 +1,23 @@
+table {
+  margin-top: 5px;
+  width: 300px;
+}
+
+th,
+td {
+  border: 1px solid black;
+  padding: 2px;
+  width: 140px;
+  text-align: center;
+}
+
+table tr.highlight {
+  background: #f8dedaff !important;
+  border: 2px solid #ba005c !important;
+  font-weight: 600 !important;
+  transition: 0.3s ease;
+}
+
+.mat-header-cell {
+  background-color: #f3dde1 !important;
+}

@@ -1,0 +1,59 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.title{
+  color: #ba005c;
+  margin-left: 40%;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 3fr; 
+  gap: 16px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+}
+
+mat-card {
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.table-card {
+  max-height: 39vh;  
+  overflow: hidden;
+}
+
+.table-card:hover {
+  overflow-y: auto;
+}
+
+.table-card.large {
+  max-height: 76vh; 
+  overflow-y: auto;
+}
